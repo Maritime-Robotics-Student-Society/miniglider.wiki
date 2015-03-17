@@ -10,7 +10,7 @@ It is based on the glider design from: http://www.seaglide.net/blog
 
 ##  Parts we already have
 * Arduino micro (CapneriK)
-* Continuous rotation servo
+* Continuous rotation servo (FatManSteamboat or Baaswex)
 
 
 ## Parts we are going to order and have a supplier for
