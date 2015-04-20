@@ -11,6 +11,7 @@ It is based on the glider design from: http://www.seaglide.net/blog
 ##  Parts we already have
 * Arduino micro (CapneriK)
 * Continuous rotation servo (FatManSteamboat or Baaswex)
+* shrinkwrap, wiring, pushbutton switch (CaperniK)
 
 
 ## Parts we are going to order and have a supplier for
@@ -21,4 +22,33 @@ It is based on the glider design from: http://www.seaglide.net/blog
 
 
 ## Part that still need attention
-ALL THE PARTS!
+### Buoyuancy Engine
+#### ca. 100 ml surringe
+The plunger needs to be solid, not only a rubber ring, since it is the part that the weights get fitted to.
+
+|Weight | diameter | length | volume | cost | url |
+| ----- |:--------:| ------:| ------:| ----:|----:|
+|  77g  |  3.5  cm |  17.5  | 100 ml | £ 1.9| [ebay](http://www.ebay.co.uk/itm/100ML-Syringe-Tube-Plastic-for-Hydroponics-Nutrient-Measuring/221523739511?_trksid=p2141725.c100338.m3726&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20141212152715%26meid%3D7985611d200749dc89011ccfe8544d12%26pid%3D100338%26rk%3D2%26rkt%3D30%26sd%3D360321174080)|
+| ??    |     ??   |   ??   |  100ml | £1.67| [ebay](http://www.ebay.co.uk/itm/100ML-Large-Plastic-Syringe-Measuring-Nutrient-Sterile-Reusable-For-Hydroponics-/390575556956?pt=LH_DefaultDomain_3&var&hash=item5af01e095c)|
+
+
+
+#### BB pellets
+These need to have a good ratio of weight vs. diameter.
+|Weight|diameter|cost|No. of pellets |url|
+|0.3g  |  6mm   | £17|          2000 |www.amazon.co.uk/Bulldog-Pellets-Weight-Premium-Airsoft/dp/B00BGN9FP6|
+
+Alternative Ideas: Sand. Washers.
+
+Washers might be the best solution!
+
+
+#### 3d printed parts
+depend on surringe
+- attachment to servo
+- attachment to plunger rubber bit + container for BB's if we use them
+
+#### Bolts and screws
+depends on surringe
+- big bolt to go into surringe
+- 3 small screws to attach to servo motor
