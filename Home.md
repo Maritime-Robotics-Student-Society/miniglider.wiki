@@ -47,7 +47,7 @@ The plunger needs to be solid, not only a rubber ring, since it is the part that
 #### BB pellets
 These need to have a good ratio of weight vs. diameter.
 |Weight|diameter|cost|No. of pellets |url|
-|0.3g  |  6mm   | £17|          2000 |www.amazon.co.uk/Bulldog-Pellets-Weight-Premium-Airsoft/dp/B00BGN9FP6|
+|0.3g  |  6mm   | £17|          2000 |[amazon](www.amazon.co.uk/Bulldog-Pellets-Weight-Premium-Airsoft/dp/B00BGN9FP6)|
 
 Alternative Ideas: Sand. Washers.
 
