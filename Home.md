@@ -28,7 +28,7 @@ It is based on the glider design from: http://www.seaglide.net/blog
 ## Parts we are going to order and have a supplier for
 | Part description | supplier | partnumber | Cost   | URL |
 | ---------------- |:--------:| ----------:| ------:| ------:|
-| some thing       | a shop   | 23         | monies | www....|
+| cake       | cake shop   | 23 cakes        | cake monies | www.cake.slice|
 
 
 
