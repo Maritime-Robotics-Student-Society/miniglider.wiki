@@ -20,7 +20,6 @@ It is based on the glider design from: http://www.seaglide.net/blog
 * 3 colours LEDs (smaria)
 * pre resistors for LEDs (CaperniK)
 * pin headers (CaperniK)
-* bottle (http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8)
 
 
 ## Parts that are obvious
@@ -65,6 +64,5 @@ depends on surringe
 - big bolt to go into surringe
 - 3 small screws to attach to servo motor
 
-### Bottle, Ballasting, Wings
-Ballasting, Wings depends on bottle
-
+#### Bottle
+- (http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8)
