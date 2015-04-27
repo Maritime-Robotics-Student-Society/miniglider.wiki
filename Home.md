@@ -54,10 +54,18 @@ Alternative Ideas: Sand. Washers.
 Washers might be the best solution!
 
 
-#### 3d printed parts
-depend on surringe
+#### 3D printed parts
+depends on syringe
 - attachment to servo
 - attachment to plunger rubber bit + container for BB's if we use them
+- attachment for wings
+- attachment for rudder
+
+#### Wires
+- a rainbow of wires
+
+#### Wings
+- sheet styrene (1.5 mm thick) 
 
 #### Bolts and screws
 depends on surringe
@@ -66,4 +74,5 @@ depends on surringe
 
 #### Bottle
 - http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8
+
 - http://www.ebay.co.uk/itm/4X-Flip-Straw-Tritan-Drinks-Sport-Hydration-Water-Bottle-Cycling-Hiking-BPA-Free/251924685735?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D30258%26meid%3D5ab514b3305f4f07a5dde416ef39274d%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D251910811633&rt=nc <-----We like this one!
