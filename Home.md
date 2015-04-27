@@ -65,10 +65,13 @@ depends on syringe
 - a rainbow of wires
 
 #### Wings
-- sheet styrene (1.5 mm thick) 
+- sheet styrene (1.5 mm thick)
+- Black: http://www.ebay.co.uk/itm/1-5mm-Black-Smooth-ABS-Sheet-A6-A5-A4-A3-Acrylonitrile-Butadiene-Styrene-Sheet-/121560944433?pt=LH_DefaultDomain_3&var=&hash=item1c4d98cf31
+- White: http://www.ebay.co.uk/itm/White-Plasticard-Styrene-Sheet-High-Impact-Polystyrene-HIPS-A5-A3-1-1-5-2-3mm-/221730394143?pt=LH_DefaultDomain_3&var=&hash=item33a029501f
 
-#### Bolts and screws
-depends on syringe
+#### Bolts, screws, fastenings
+- various things: cable ties
+The screw for buoyancy engine depends on syringe
 - big bolt to go into syringe
 - 3 small screws to attach to servo motor
 
