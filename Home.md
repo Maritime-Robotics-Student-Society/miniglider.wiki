@@ -75,8 +75,9 @@ The screw for buoyancy engine depends on syringe
 - big bolt to go into syringe
 - 3 small screws to attach to servo motor
 
-#### IR reciever
-- TSOP38238 [datasheet](http://pdf1.alldatasheet.com/datasheet-pdf/view/252390/VISHAY/TSOP38238.html)
+#### IR reciever/remote
+- Recieve: TSOP38238 [datasheet](http://pdf1.alldatasheet.com/datasheet-pdf/view/252390/VISHAY/TSOP38238.html)
+- Remote: either a adafruit one, a generic tv remote we may need to change the software for, or an IR led which will require more work
 
 #### Bottle
 - [ebay](http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8) <--- same as Russel's
