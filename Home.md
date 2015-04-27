@@ -64,3 +64,7 @@ depend on surringe
 depends on surringe
 - big bolt to go into surringe
 - 3 small screws to attach to servo motor
+
+### Bottle, Ballasting, Wings
+Ballasting, Wings depends on bottle
+
