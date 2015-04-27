@@ -11,8 +11,19 @@ It is based on the glider design from: http://www.seaglide.net/blog
 ##  Parts we already have
 * Arduino micro (CapneriK)
 * Continuous rotation servo (FatManSteamboat or Baaswex)
-* shrinkwrap, wiring, pushbutton switch (CaperniK)
+* shrinkwrap, wiring, pushbutton switch *2 (CaperniK)
+* 9 Volt snap connector (CaperniK)
+* pair of lipo battery connectors (CaperniK)
+* proto board (CaperniK)
+* 10 kOhm potentiometer (CaperniK)
+* 5 Ohm resistor (CaperniK)
+* 3 colours LEDs (smaria)
+* pre resistors for LEDs (CaperniK)
+* pin headers (CaperniK)
 
+
+## Parts that are obvious
+* 9 V battery (smaria)
 
 ## Parts we are going to order and have a supplier for
 | Part description | supplier | partnumber | Cost   | URL |
