@@ -66,8 +66,8 @@ depends on syringe
 
 #### Wings
 - sheet styrene (1.5 mm thick)
-- Black: http://www.ebay.co.uk/itm/1-5mm-Black-Smooth-ABS-Sheet-A6-A5-A4-A3-Acrylonitrile-Butadiene-Styrene-Sheet-/121560944433?pt=LH_DefaultDomain_3&var=&hash=item1c4d98cf31
-- White: http://www.ebay.co.uk/itm/White-Plasticard-Styrene-Sheet-High-Impact-Polystyrene-HIPS-A5-A3-1-1-5-2-3mm-/221730394143?pt=LH_DefaultDomain_3&var=&hash=item33a029501f
+- Black: [ebay](http://www.ebay.co.uk/itm/1-5mm-Black-Smooth-ABS-Sheet-A6-A5-A4-A3-Acrylonitrile-Butadiene-Styrene-Sheet-/121560944433?pt=LH_DefaultDomain_3&var=&hash=item1c4d98cf31)
+- White: [ebay](http://www.ebay.co.uk/itm/White-Plasticard-Styrene-Sheet-High-Impact-Polystyrene-HIPS-A5-A3-1-1-5-2-3mm-/221730394143?pt=LH_DefaultDomain_3&var=&hash=item33a029501f)
 
 #### Bolts, screws, fastenings
 - various things: cable ties
@@ -76,6 +76,6 @@ The screw for buoyancy engine depends on syringe
 - 3 small screws to attach to servo motor
 
 #### Bottle
-- http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8 <--- same as Russel's
+- [ebay](http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8) <--- same as Russel's
 
-- http://www.ebay.co.uk/itm/4X-Flip-Straw-Tritan-Drinks-Sport-Hydration-Water-Bottle-Cycling-Hiking-BPA-Free/251924685735?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D30258%26meid%3D5ab514b3305f4f07a5dde416ef39274d%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D251910811633&rt=nc <-----We like this one!
+- [ebay](http://www.ebay.co.uk/itm/4X-Flip-Straw-Tritan-Drinks-Sport-Hydration-Water-Bottle-Cycling-Hiking-BPA-Free/251924685735?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D30258%26meid%3D5ab514b3305f4f07a5dde416ef39274d%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D251910811633&rt=nc) <-----We like this one!
