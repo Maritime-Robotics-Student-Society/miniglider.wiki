@@ -20,7 +20,8 @@ It is based on the glider design from: http://www.seaglide.net/blog
 * 3 colours LEDs (smaria)
 * pre resistors for LEDs (CaperniK)
 * pin headers (CaperniK)
-
+* 3x 75cl plastic water bottles for small glider (FatManSteamboat)
+* 3x 100ml syringes for buoyancy engine (FatManSteamboat)
 
 ## Parts that are obvious
 * 9 V battery (smaria)
@@ -32,15 +33,21 @@ It is based on the glider design from: http://www.seaglide.net/blog
 
 
 
-## Part that still need attention
+## Parts that still need attention
+
 ### Buoyuancy Engine
-#### ca. 100 ml surringe
-The plunger needs to be solid, not only a rubber ring, since it is the part that the weights get fitted to.
+#### ca. 100 ml syringe **PURCHASED** (Link kept for reference)
+Plunger is solid. 
 
 |Weight | diameter | length | volume | cost | url |
 | ----- |:--------:| ------:| ------:| ----:|----:|
 |  77g  |  3.5  cm |  17.5  | 100 ml | £ 1.9| [ebay](http://www.ebay.co.uk/itm/100ML-Syringe-Tube-Plastic-for-Hydroponics-Nutrient-Measuring/221523739511?_trksid=p2141725.c100338.m3726&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20141212152715%26meid%3D7985611d200749dc89011ccfe8544d12%26pid%3D100338%26rk%3D2%26rkt%3D30%26sd%3D360321174080)|
 | ??    |     ??   |   ??   |  100ml | £1.67| [ebay](http://www.ebay.co.uk/itm/100ML-Large-Plastic-Syringe-Measuring-Nutrient-Sterile-Reusable-For-Hydroponics-/390575556956?pt=LH_DefaultDomain_3&var&hash=item5af01e095c)|
+
+#### Attaching the syringe buoyancy engine to the bottle straw "port".
+Currently none of the tubes are the perfect diameter and modifying the tubes/straws currently availbe is the best best:
+*Check if thermoplastic and able to stretch with heat
+*Heat shrink for rudimentary water-proofing or cable-ties on stretched material
 
 
 
@@ -53,6 +60,8 @@ Alternative Ideas: Sand. Washers.
 
 Washers might be the best solution!
 
+Currently both Russell and Jared have a bunch of metal BB pellets. Remains to be validated before moving to "parts we already have"
+
 
 #### 3D printed parts
 depends on syringe
@@ -60,6 +69,7 @@ depends on syringe
 - attachment to plunger rubber bit + container for BB's if we use them
 - attachment for wings
 - attachment for rudder
+MEASUREMENTS TO BE TAKEN STILL
 
 #### Wires
 - a rainbow of wires
@@ -79,7 +89,5 @@ The screw for buoyancy engine depends on syringe
 - Recieve: TSOP38238 [datasheet](http://pdf1.alldatasheet.com/datasheet-pdf/view/252390/VISHAY/TSOP38238.html)
 - Remote: either a adafruit one, a generic tv remote we may need to change the software for, or an IR led which will require more work
 
-#### Bottle
-- [ebay](http://www.ebay.co.uk/itm/Aladdin-Papillon-Water-Bottle-Recycled-Materials-Water-Keeper-Camping-Equipment-/351059378168?pt=LH_DefaultDomain_3&var=620288351068&hash=item51bcc4fff8) <--- same as Russel's
-
+#### Bottle **PURCHASED** (Link kept for reference)
 - [ebay](http://www.ebay.co.uk/itm/4X-Flip-Straw-Tritan-Drinks-Sport-Hydration-Water-Bottle-Cycling-Hiking-BPA-Free/251924685735?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D30258%26meid%3D5ab514b3305f4f07a5dde416ef39274d%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D251910811633&rt=nc) <-----We like this one!
